@@ -88,16 +88,16 @@
     <div class="flex flex-wrap items-center justify-between gap-4">
       <div>
         <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-gold-400 tracking-wide">⚜️ Lord Valerio</h1>
-        <p class="text-ink-300 text-sm sm:text-base">Guerrero Nivel 5 · Maestro del Combate · <span class="text-ink-400">D&amp;D 5e (2024)</span></p>
+        <p class="text-ink-300 text-sm sm:text-base">Guerrero Nivel 6 · Maestro del Combate · <span class="text-ink-400">D&amp;D 5e (2024)</span></p>
       </div>
       <div class="flex flex-wrap gap-2 text-center">
         <div class="bg-ink-950/70 border border-gold-600/40 rounded-xl px-3 py-2 min-w-[72px]">
           <div class="text-[10px] uppercase tracking-widest text-ink-400">CA</div>
-          <div class="font-display text-2xl text-gold-300">19</div>
+          <div class="font-display text-2xl text-gold-300">20</div>
         </div>
         <div class="bg-ink-950/70 border border-gold-600/40 rounded-xl px-3 py-2 min-w-[72px]">
           <div class="text-[10px] uppercase tracking-widest text-ink-400">PG</div>
-          <div class="font-display text-2xl text-crimson-400" id="hdrHp">49</div>
+          <div class="font-display text-2xl text-crimson-400" id="hdrHp">64</div>
         </div>
         <div class="bg-ink-950/70 border border-gold-600/40 rounded-xl px-3 py-2">
           <div class="text-[10px] uppercase tracking-widest text-ink-400">Velocidad</div>
@@ -109,7 +109,7 @@
         </div>
       </div>
     </div>
-    <p class="text-[11px] text-ink-400 mt-3">CA 19 = Cuero tachonado (12) + Des (+5) + Escudo (+2) · Iniciativa +8 (Alerta) · CD de maniobras 16 · Ataque Adicional (2 ataques)</p>
+    <p class="text-[11px] text-ink-400 mt-3">CA 20 = Cuero tachonado (12) + Des (+5) + Escudo +1 (+3) · Iniciativa +8 (Alerta) · CD de maniobras 16 · Ataque Adicional (2 ataques)</p>
   </header>
 
   <div class="grid gap-5 lg:grid-cols-2">
@@ -175,7 +175,7 @@
     <!-- FICHA -->
     <section class="card p-4 sm:p-5 lg:col-span-2">
       <details open>
-        <summary class="card-title text-xl cursor-pointer select-none">📜 Ficha del Personaje · Nivel 5</summary>
+        <summary class="card-title text-xl cursor-pointer select-none">📜 Ficha del Personaje · Nivel 6</summary>
         <div id="sheet" class="mt-4 space-y-5"></div>
       </details>
     </section>
@@ -183,7 +183,7 @@
     <!-- COMBOS -->
     <section class="card p-4 sm:p-5 lg:col-span-2">
       <details open>
-        <summary class="card-title text-xl cursor-pointer select-none">🧠 Combos óptimos · Nivel 5</summary>
+        <summary class="card-title text-xl cursor-pointer select-none">🧠 Combos óptimos · Nivel 6</summary>
         <div class="mt-4 space-y-4 text-sm">
           <p class="text-ink-300">Arma principal: <b class="text-gold-300">Espada Larga +1 a una mano con escudo</b> (+8 · 1d8 + 7 · +3d6 contra dragones). Usa Fuerza (19 por los Guanteletes): no es Sutil. Tenés <b class="text-gold-300">2 ataques</b> por acción Atacar. Cada impacto aplica <b class="text-gold-300">Debilitar</b>: el objetivo tiene desventaja en su próximo ataque antes del inicio de tu próximo turno. Los 4 dados de superioridad vuelven en descanso corto: usalos sin miedo.</p>
           <p class="text-xs text-ink-400"><b class="text-gold-400">Regla clave:</b> la desventaja <b>no se acumula</b>. Debilitar, Asustado (Amenazante) y Derribado le dan desventaja a sus ataques, así que contra <b>el mismo</b> objetivo alcanza con una. Repartilas entre varios enemigos.</p>
@@ -238,14 +238,16 @@
               <li><b>Ataques 1 y 2 → Espada Larga:</b> 1d8 + 7 + 3d6 cada uno (+1d8 de Finta en el primero). Debilitar le da desventaja en su próximo ataque (en un ataque múltiple, solo al primero).</li>
               <li>Si el dragón es <b>Grande o menor</b> y está en el suelo, podés usar el ataque 1 para derribarlo (combo 3).</li>
               <li><b>Reacción → Parada</b> contra garra o mordisco (no sirve contra el aliento: es una salvación, no un ataque).</li>
+              <li><b>Aliento Gélido</b> (Recarga 5–6, cono de 9 m): TS de <b>Constitución</b> CD 15 con <b>+7</b> (Duradero). Si fallás, <b>Punto de Suerte</b> (ventaja) o <b>Inspiración Heroica</b> (repetir el d20). No te pongas en línea con tus aliados: el cono los agarra a todos.</li>
             </ol>
-            <p class="text-xs text-ink-400 mt-2">Unos 50 de daño si pegan los dos. A dos manos hacés <b>menos</b> (1d10 + 5, sin Duelo) y bajás a CA 17: no conviene.</p>
+            <p class="text-xs text-ink-400 mt-2">Unos 50 de daño si pegan los dos. A dos manos hacés <b>menos</b> (1d10 + 5, sin Duelo) y bajás de CA 20 a 17: no conviene.</p>
           </div>
 
           <div class="rounded-xl border border-ink-600 bg-ink-950/50 p-3">
             <div class="font-display text-gold-300 text-base mb-1">💨 6 · Salida táctica (cuando estás bajo de PG)</div>
             <ol class="list-decimal ml-5 space-y-1">
-              <li><b>Acción adicional → Tomar Aliento:</b> curás 1d10 + 5 y te movés <b>4,5 m sin provocar</b> (Desplazamiento Táctico).</li>
+              <li><b>Acción adicional → Tomar Aliento:</b> curás 1d10 + 6 y te movés <b>4,5 m sin provocar</b> (Desplazamiento Táctico).</li>
+              <li><b>Sin usos de Tomar Aliento → Recuperación Rápida</b> (Duradero): acción adicional, gastás 1 Dado de Golpe y curás 1d10.</li>
               <li><b>Acción → Atacar</b> desde la nueva posición (con el arco si te alejaste) o Correr si hay que salir.</li>
             </ol>
           </div>
@@ -285,7 +287,7 @@
 <div id="modal" class="fixed inset-0 z-40 hidden items-end sm:items-center justify-center bg-black/70 p-4">
   <div class="card w-full max-w-md p-5" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <h3 id="modalTitle" class="card-title text-xl mb-1">☕ Descanso Corto</h3>
-    <p class="text-xs text-ink-400 mb-4">Gasta Dados de Golpe: cada uno cura 1d10 + Mod. Con (+3).</p>
+    <p class="text-xs text-ink-400 mb-4">Gasta Dados de Golpe: cada uno cura 1d10 + Mod. Con (+4).</p>
     <div id="modalBody"></div>
     <button class="btn btn-gold w-full mt-4" data-act="closeModal">Terminar descanso</button>
   </div>
@@ -300,8 +302,8 @@
   'use strict';
 
   const STORAGE_KEY = 'lord-valerio-tracker-v5';
-  const CON_MOD = 3; // Constitución 17 (hoja PDF v13)
-  const FIGHTER_LEVEL = 5;
+  const CON_MOD = 4; // Constitución 18 (17 + Duradero en nivel 6)
+  const FIGHTER_LEVEL = 6;
   const SPEED = 30;
 
   // ---------- Utilidades ----------
@@ -317,7 +319,7 @@
   // ---------- Estado por defecto ----------
   const CALTROPS_INFO = `🎒 En tu cinturón · Acción: cubren ${fmt(5)} · TS Des CD 15 o 1 perforante y velocidad 0`;
   const defaults = () => ({
-    hp: 49, maxHp: 49, temp: 0,
+    hp: 64, maxHp: 64, temp: 0,
     round: 1, moved: 0, dash: false, surgeActive: false,
     turn: { move: false, action: false, extra: false, bonus: false, reaction: false, object: false },
     res: {
@@ -327,7 +329,7 @@
       wind:  { cur: 3, max: 3 },
       surge: { cur: 1, max: 1 },
       sup:   { cur: 4, max: 4 },
-      hd:    { cur: 5, max: 5 }
+      hd:    { cur: 6, max: 6 }
     },
     items: [
       { id: uid(), icon: '🏹', name: 'Flechas de Arco Largo', cur: 59, max: 60, info: `Alcance 150/600 pies (${meters(150)}/${meters(600)} m) · Maestría: Ralentizar` },
@@ -349,7 +351,7 @@
     sup:   { icon: '🎲', name: 'Dados de Superioridad', sub: 'd8 · CD 16 · Ataque Amenazante · Finta · Parada' }
   };
 
-  // ---------- Ficha (Nivel 5 · hoja v17 + objetos mágicos) ----------
+  // ---------- Ficha (Nivel 6 · hoja v17 + objetos mágicos + Duradero) ----------
   const PROF = 3;
   const abilityMod = score => Math.floor((score - 10) / 2);
   const signed = n => (n >= 0 ? `+${n}` : `${n}`);
@@ -357,7 +359,7 @@
   const ABILITIES = [
     { k: 'FUE', name: 'Fuerza',       score: 19, save: true, note: 'Guanteletes de Fuerza de Ogro (base 14)' },
     { k: 'DES', name: 'Destreza',     score: 20, save: false },
-    { k: 'CON', name: 'Constitución', score: 17, save: true },
+    { k: 'CON', name: 'Constitución', score: 18, save: true, note: 'Duradero (base 17)' },
     { k: 'INT', name: 'Inteligencia', score: 11, save: false },
     { k: 'SAB', name: 'Sabiduría',    score: 16, save: false },
     { k: 'CAR', name: 'Carisma',      score: 14, save: false }
@@ -397,6 +399,7 @@
     ['Parada', 'Reacción al recibir daño cuerpo a cuerpo: reduces el daño en 1d8 + 5.'],
     ['Estudio de la Guerra', 'Competencia con Herramientas de Cartógrafo y en Perspicacia.'],
     ['Mejora de Característica (Nv 4)', '+2 a Destreza (19 → 20).'],
+    ['Duradero (Nv 6)', '+1 a Constitución (17 → 18). Ventaja en las tiradas de salvación contra muerte. Recuperación Rápida: como acción adicional, gastás 1 Dado de Golpe y recuperás PG igual a la tirada.'],
     ['Alerta', `+${PROF} a la iniciativa (total ${signed(MOD.DES + PROF)}). Puedes intercambiar tu iniciativa con un aliado dispuesto.`],
     ['Afortunado', '3 Puntos de Suerte (= bonificador de competencia) por descanso largo: ventaja propia o desventaja a un ataque contra ti.'],
     ['Ingenioso (Humano)', 'Inspiración Heroica tras cada descanso largo.']
@@ -406,7 +409,7 @@
     { k: 'move',     icon: '🦶', title: 'Movimiento',             desc: `Hasta ${fmt(30)}` },
     { k: 'action',   icon: '⚔️', title: 'Acción Principal',       desc: `Atacar · Agarre (${fmt(5)}) · Empujón (${fmt(5)}) · Destrabarse · Esquivar · Correr` },
     { k: 'extra',    icon: '⚡', title: 'Acción Principal extra', desc: 'Otorgada por Acción Súbita', onlyIfSurge: true },
-    { k: 'bonus',    icon: '💨', title: 'Acción Adicional',       desc: 'Tomar Aliento (+ medio movimiento) · Finta (1 dado sup.) · Beber poción' },
+    { k: 'bonus',    icon: '💨', title: 'Acción Adicional',       desc: 'Tomar Aliento (+ medio movimiento) · Finta (1 dado sup.) · Recuperación Rápida (1 Dado de Golpe) · Beber poción' },
     { k: 'reaction', icon: '🛡️', title: 'Reacción',               desc: `Ataque de oportunidad (${fmt(5)}) · Parada (reduce 1d8 + 5)` },
     { k: 'object',   icon: '🗝️', title: 'Interacción con Objeto', desc: 'Desenvainar, abrir una puerta, recoger algo…' }
   ];
@@ -485,7 +488,7 @@
     }
     state.hp = clamp(state.hp - rest, 0, state.maxHp);
     log(`${source}: −${amount} PG (${state.hp}/${state.maxHp}${state.temp ? `, ${state.temp} temp.` : ''})`);
-    if (state.hp === 0) toast('💀 ¡Lord Valerio cae inconsciente! Tiradas de salvación contra muerte.');
+    if (state.hp === 0) toast('💀 ¡Lord Valerio cae inconsciente! Tiradas de salvación contra muerte con ventaja (Duradero).');
   }
 
   // ---------- Render ----------
@@ -610,7 +613,10 @@
           <div class="flex gap-1.5 mt-2">${pips(hd.cur, hd.max)}</div>
         </div>
         <div class="font-display text-2xl text-gold-300">${hd.cur}<span class="text-ink-400 text-base">/${hd.max}</span></div>
-      </div>`;
+      </div>
+      <button class="btn btn-heal w-full mt-2" data-act="speedyHD" ${hd.cur === 0 || state.hp === 0 || state.hp >= state.maxHp ? 'disabled' : ''}>
+        ⚡ Recuperación Rápida · Acción Adicional · 1d10
+      </button>`;
   }
 
   function renderItems() {
@@ -716,10 +722,10 @@
       <div class="grid grid-cols-3 sm:grid-cols-6 gap-2">
         ${stat('Competencia', signed(PROF))}
         ${stat('Iniciativa', signed(MOD.DES + PROF))}
-        ${stat('CA', '19 <span class="text-xs text-ink-400">(17 sin escudo)</span>')}
+        ${stat('CA', '20 <span class="text-xs text-ink-400">(17 sin escudo)</span>')}
         ${stat('Percepción pasiva', 10 + SKILLS.find(s => s.name === 'Percepción').mod)}
         ${stat('CD maniobras', 8 + PROF + MOD.DES)}
-        ${stat('Dados de Golpe', '5d10')}
+        ${stat('Dados de Golpe', `${FIGHTER_LEVEL}d10`)}
       </div>
       <div>
         <h3 class="text-sm uppercase tracking-widest text-ink-400 mb-2">Características y salvaciones</h3>
@@ -977,6 +983,15 @@
       toast('🌙 Descanso Largo: ¡Lord Valerio está como nuevo!');
     },
     rollHD() { spendHitDie(rollDie(10)); },
+    speedyHD() {
+      const hd = state.res.hd;
+      if (hd.cur === 0 || state.hp === 0) return false;
+      hd.cur--;
+      const d = rollDie(10);
+      const gained = heal(d, `Recuperación Rápida (d10: ${d})`);
+      state.turn.bonus = true;
+      toast(`⚡ Recuperación Rápida: d10 = ${d} → +${gained} PG`);
+    },
     manualHD() {
       const face = parseInt(document.getElementById('hdManual').value, 10);
       if (!(face >= 1 && face <= 10)) { toast('El d10 debe estar entre 1 y 10'); return false; }
