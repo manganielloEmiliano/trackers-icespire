@@ -320,6 +320,7 @@
   const CALTROPS_INFO = `🎒 En tu cinturón · Acción: cubren ${fmt(5)} · TS Des CD 15 o 1 perforante y velocidad 0`;
   const defaults = () => ({
     hp: 64, maxHp: 64, temp: 0,
+    restedAtLevel: FIGHTER_LEVEL,
     round: 1, moved: 0, dash: false, surgeActive: false,
     turn: { move: false, action: false, extra: false, bonus: false, reaction: false, object: false },
     res: {
@@ -424,7 +425,7 @@
       // Subida de nivel: los máximos salen siempre del código; si crecen, la diferencia se suma al valor actual
       const grow = (cur, oldMax, newMax) => clamp(cur + Math.max(0, newMax - (oldMax ?? newMax)), 0, newMax);
       const savedRes = saved.res || {};
-      return {
+      const st = {
         ...base, ...saved,
         maxHp: base.maxHp,
         hp: grow(saved.hp ?? base.hp, saved.maxHp, base.maxHp),
@@ -439,6 +440,15 @@
           : base.items,
         log: Array.isArray(saved.log) ? saved.log : []
       };
+      // Subida de nivel con descanso largo: una sola vez por nivel, PG y recursos al máximo
+      if (saved.restedAtLevel !== FIGHTER_LEVEL) {
+        st.hp = st.maxHp;
+        st.temp = 0;
+        Object.values(st.res).forEach(r => { r.cur = r.max; });
+        st.restedAtLevel = FIGHTER_LEVEL;
+        st.log = [{ r: st.round, t: `🌙 Descanso Largo al subir a nivel ${FIGHTER_LEVEL}: PG y recursos restablecidos`, time: new Date().toLocaleTimeString('es-AR', { hour: '2-digit', minute: '2-digit' }) }, ...st.log].slice(0, 60);
+      }
+      return st;
     } catch { return base; }
   }
 
